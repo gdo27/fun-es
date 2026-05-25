@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+void fibonacci(int);
+int main(){
+    int n;
+    printf("Digite a quantidade de termos: ");
+    scanf("%d", &n);
+    fibonacci(n);
+}
+void fibonacci(int n){
+    int a = 0, b = 1, c;
+    for(int i=0;i<n;i++){
+        printf("%d ", a);
+        c = a + b;
+        a = b;
+        b = c;
+    }
+}
